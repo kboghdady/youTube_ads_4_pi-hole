@@ -15736,6 +15736,7 @@ rr1---sn-q4flrnl7.googlevideo.com
 rr1---sn-q4flrnlz.googlevideo.com
 rr1---sn-q4flrnsd.googlevideo.com
 rr1---sn-q4flrnsk.googlevideo.com
+rr1---sn-q4flrnsl.googlevideo.com
 rr1---sn-q4flrnss.googlevideo.com
 rr1---sn-q4fzen7e.googlevideo.com
 rr1---sn-q4fzen7r.googlevideo.com
@@ -15869,6 +15870,7 @@ rr3---sn-5hne6nzd.googlevideo.com
 rr3---sn-5hnednsz.googlevideo.com
 rr3---sn-5hnekn7l.googlevideo.com
 rr3---sn-5hneknek.googlevideo.com
+rr3---sn-5uaezned.googlevideo.com
 rr3---sn-a5m7lnlz.googlevideo.com
 rr3---sn-a5mekn6l.googlevideo.com
 rr3---sn-a5mekn6s.googlevideo.com
